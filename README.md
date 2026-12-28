@@ -2,13 +2,15 @@
 
 **Chris Dzoba · December 2026**
 
+**[Explore all six foldings in your browser](https://dzoba.github.io/six-thin-boxes/)**
+
 The same sheet of **364,498 unit squares** covers each of six different integer-sided cuboids. Each box is just one unit thick. The sheet is connected by edges and has no holes, slits or point pinches.
 
 Every square covers exactly one unit square of the chosen box. Each pair of neighboring squares agrees point for point along its common edge. These are six exact folded surface maps. A continuous collision-free motion from the plane is a separate question.
 
 ![Six views of the same patch of paper, colored by the face it covers on each box](diagram.svg)
 
-Each panel shows the **same 723 paper squares** in a 52 × 36 window. Teal and blue distinguish the two broad faces. Orange marks the four thin sides. The sheet continues beyond the window. Download [explore.html](explore.html) and open it locally to move the window along the net.
+Each panel shows the **same 723 paper squares** in a 52 × 36 window. Teal and blue distinguish the two broad faces. Orange marks the four thin sides. The sheet continues beyond the window. Use the slider in the [interactive viewer](https://dzoba.github.io/six-thin-boxes/) to move along the sheet. For offline use, download [explore.html](explore.html) and open it locally.
 
 ## The six cuboids
 
